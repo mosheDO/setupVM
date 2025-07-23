@@ -101,6 +101,11 @@ source $ZSH/oh-my-zsh.sh
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
+
+# change script from dos 2 unix
+alias dos2unix='function _dos2unix(){ sed -i -e "s/\r$//" "$1"; }; _dos2unix'
+
+
 export PATH="/usr/local/opt/openssl@1.1/bin:$PATH"
 export PATH="/usr/local/opt/openssl/bin:$PATH"
 export PATH="/usr/local/opt/mysql56/bin:$PATH"
